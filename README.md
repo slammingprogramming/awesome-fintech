@@ -29,6 +29,7 @@ Commercial projects can include a Github link to their source-available code for
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) – invoice clients, facilitate payments, track time/tasks, handle expenses, and more (built with Laravel and Flutter)
 - [Kill Bill](https://github.com/killbill/killbill) – an SaaS-like subscription management and billing solution with real-time analytics and financial reports
 - [Manta](https://github.com/hql287/Manta) – flexible invoicing desktop app with diverse and customizable templates
+- [Toolkit Labs Invoice](https://github.com/YtinuMoc/toolkitlabs-invoice) – browser invoice and receipt generator; print or save as PDF locally with no account. [Commercial white-label pack](https://buy.stripe.com/bJeeVea187TScZwb095Ne0k?client_reference_id=awesome-fintech-v1) (EUR 249 one-time) adds your logo, colors, six templates, unlimited batch CLI. [Live demo](https://ytinumoc.github.io/toolkitlabs-invoice/).
 
 ## Analytics & Visualization
 - [amCharts](https://github.com/amcharts/amcharts4) – a simple and flexible drop-in data visualization solution
